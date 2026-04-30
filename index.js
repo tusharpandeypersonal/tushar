@@ -1,15 +1,15 @@
-const express = require('express')
-const app = express()
+const express = require('express');
+const app = express();
 
-app.get('/', function (req, res) {
-  res.send('Hello MCKV')
-})
+app.get('/', (req, res) => {
+  res.send('Hello MCKV');
+});
 
-app.get('/courses', function (req, res) {
-  res.send('Print all courses')
-})
+app.get('/courses', (req, res) => {
+  res.send('Print all courses');
+});
 
-app.listen(4000, ()=>{
-    console.log("Started server");
-}
-)
+const PORT = process.env.PORT || 4000;
+app.listen(PORT, () => {
+  console.log(`Server started on port ${PORT}`);
+});
